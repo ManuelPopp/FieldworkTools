@@ -111,22 +111,22 @@ class Matrice4TConfig(Config):
     sensortypes: list = field(default_factory = lambda: ["visable", "ir"])
     altitude: float = 50.0
     sensorfactor: float = 21.6888427734375
-    sideoverlap: float = 0.8
+    sideoverlap: float = 0.75
     frontoverlap: float = 0.9
-    overlapsensor: str = "MS"
+    overlapsensor: str = "IR"
     horizontalfov: float = 61.2
     verticalfov: float = 48.1
     secondary_hfov: float = 84.0
     secondary_vfov: float = None  # Unknown value, set to None
     coefficients_sol: list = field(
-        default_factory = lambda: [-0.0119347, 1.19347]
+        default_factory = lambda: [-0.003285984, 0.3764861]
         )
     coefficients_atd: list = field(
         default_factory = lambda: [
             -0.00896313366070803, 0.8963133773348276
             ]
         )
-    flightspeed: float = 4.0
+    flightspeed: float = 2.5
     template_directory: str = os.path.join(".", "templates", "m3m")
 
 @dataclass

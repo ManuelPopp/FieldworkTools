@@ -24,8 +24,8 @@ plot(slope ~ altitude, data = parameter_df)
 ms <- lm(slope ~ altitude, data = parameter_df)
 abline(a = coefficients(ms)[1], b = coefficients(ms)[2], col = "red")
 
-altitude = 70
-overlap = 70
+altitude = 50
+overlap = 75
 
 c1 <- coefficients(ms)[2]
 c2 <- coefficients(mi)[2]

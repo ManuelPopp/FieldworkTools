@@ -176,7 +176,7 @@ class CreateSamplingPlot(QgsProcessingAlgorithm):
         
 
         # Matrice 4T Flightplan
-        # Spacing at 85 m AGL DEM follow and 85 % side overlap is 15.5 m
+        # Spacing at 50 m AGL DEM follow and 75 % side overlap is 7.75 m
         alg_params = {
             "ALTITUDE": 50 if parameters["dtm"] is None else 85,
             "ALTTYPE": 0 if parameters["dtm"] is None else 1,  # AGL: RTF=0, DTM follow=1
